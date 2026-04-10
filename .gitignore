@@ -1,0 +1,9 @@
+.env
+node_modules
+dist
+.next
+apps/*/.next
+data/*.json
+data/*.db
+data/*.db-*
+
